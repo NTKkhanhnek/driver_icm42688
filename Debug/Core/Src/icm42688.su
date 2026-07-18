@@ -1,0 +1,17 @@
+icm42688.c:22:31:ICM42688_ConvertSPIStatus	16	static
+icm42688.c:37:31:ICM42688_WriteReg	16	static
+icm42688.c:42:31:ICM42688_ReadReg	16	static
+icm42688.c:52:31:ICM42688_ReadRegs	16	static
+icm42688.c:62:31:ICM42688_SelectBank	16	static
+icm42688.c:67:31:ICM42688_CheckID	16	static
+icm42688.c:84:31:ICM42688_Reset	8	static
+icm42688.c:95:31:ICM42688_SetFilterBandwidth	8	static
+icm42688.c:100:14:ICM42688_GetAccelSensitivity	4	static
+icm42688.c:116:14:ICM42688_GetGyroSensitivity	4	static
+icm42688.c:140:24:ICM42688_Init	8	static
+icm42688.c:196:24:ICM42688_ReadWhoAmI	16	static
+icm42688.c:217:24:ICM42688_SetAccelConfig	24	static
+icm42688.c:237:24:ICM42688_SetGyroConfig	24	static
+icm42688.c:257:24:ICM42688_ReadRawData	32	static
+icm42688.c:290:24:ICM42688_ConvertRawToSensorData	24	static
+icm42688.c:314:24:ICM42688_ReadSensorData	32	static
